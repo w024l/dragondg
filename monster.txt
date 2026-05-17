@@ -13,3 +13,4 @@ struct Monster {
     }
 
 };
+// The monster evolved into a Golden Dragon!!
