@@ -9,7 +9,7 @@ struct Monster {
     int dmg = 15 ;
 
     void moAct() {
-        cout << "Monster is roaring in the dark.." << endl ;
+        cout << "Monster attacks with fire breath! Damage is doubled!" << endl ;
     }
 
 };

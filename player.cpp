@@ -9,7 +9,7 @@ struct player {
     int dmg = 20 ;
 
     void doAct() {
-        cout << "Player Wael is preparing for battle.." << endl ;
+        cout << "Player Wael performes a critical strike" << endl ;
     }
 
 };
