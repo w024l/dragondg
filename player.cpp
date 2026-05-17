@@ -12,4 +12,8 @@ struct player {
         cout << "Player Wael performes a critical strike" << endl ;
     }
 
+    void cheat() {
+    cout << "cheat activated: HP = 999999999" << endl ;
+    }
+
 };
