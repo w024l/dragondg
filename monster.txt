@@ -1,0 +1,15 @@
+#include <iostream>
+#include <string>
+using namespace std ;
+
+struct Monster {
+
+    string type = "Dragon" ;
+    int hp = 150 ;
+    int dmg = 15 ;
+
+    void moAct() {
+        cout << "Monster is roaring in the dark.." << endl ;
+    }
+
+};
